@@ -26,6 +26,7 @@ Current Status
 - Four high-resolution board photographs have been added.
 - Two-board construction is confirmed: an OBD/main MCU board and a USB-C/radio board.
 - A four-pad debug header is visibly labeled `GND`, `CLK`, `DIO`, and `3V3`.
+- An [annotated board map](docs/board-map.md) and [component inventory](docs/component-inventory.md) establish stable research identifiers and confidence levels.
 - Hardware identification and OBD pin tracing are in progress.
 
 ## Planned Work
