@@ -23,13 +23,16 @@ Current Status
 
 - Device enumerates as a USB Serial Device on Windows.
 - PCB has been disassembled for analysis.
-- Hardware documentation is beginning.
+- Four high-resolution board photographs have been added.
+- Two-board construction is confirmed: an OBD/main MCU board and a USB-C/radio board.
+- A four-pad debug header is visibly labeled `GND`, `CLK`, `DIO`, and `3V3`.
+- Hardware identification and OBD pin tracing are in progress.
 
 ## Planned Work
 
-- Photograph PCB
 - Identify every IC
 - Trace OBD-II pin routing
+- Verify the labeled debug header electrically before connecting a probe
 - Capture USB traffic
 - Analyze firmware
 - Build open-source driver support
